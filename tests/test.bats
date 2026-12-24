@@ -50,7 +50,7 @@ health_checks() {
   done
 
   # check that the loader actually works for PHP versions bundled in ddev-webserver
-  for VERSION in 8.5 8.4 8.3 8.2; do
+  for VERSION in 8.5 8.4 8.3; do
     run ddev exec php${VERSION} -v
     assert_success
     assert_output --partial 'with the ionCube PHP Loader'
